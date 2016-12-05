@@ -1,4 +1,4 @@
-Forum for general discussions: http://test1physics.freeforums.net/thread/2/implement-ml-hep
+Forum for general discussions: http://test1physics.freeforums.net/
 
 Project (issues) management: https://waffle.io/physicsanalysis/test1
 
