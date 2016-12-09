@@ -1,8 +1,6 @@
 Forum for general discussions: http://test1physics.freeforums.net/
 
-*new websites*
-
-Project (issues) management:  
+**new websites** for Project (issues) management:  
 _favorite_: https://huboard.com/physicsanalysis/test1  
 _similar alternative_: https://overv.io/physicsanalysis/test1/
 *old*: https://waffle.io/physicsanalysis/test1
